@@ -4,7 +4,7 @@ const Contact = (props)=>{
     return <div className="flex flex-col items-center">
         <span className={`${isDark ? '':'text-[white]'} font-bold text-[18px] mb-4`}>Am looking forward to oppotunities to contribute to meaniful tech work.</span>
         <form action="" method="POST" className="flex flex-col gap-4 w-[300px] border-2 border-[green] md:w-[400px] p-2 mb-8">
-            <h1 className="text-center font-bold text-cyan-800 text-2xl">Message Me</h1>
+            <h1 className="text-center font-bold text-cyan-800 text-2xl">Message Us</h1>
             <input type="text" placeholder="FullName" required name="FullName" className="border-2 border-cyan-800 p-2 rounded-[10px] bg-gray-200"/>
             <input ref={sectionRef}  type="email" placeholder="Email" required name="Email" className="border-2 border-cyan-800 p-2 rounded-[10px] outline-none bg-gray-200"/>
             <textarea name="Message" id="" placeholder="Message......" className="border-2 border-cyan-800 p-2 rounded-[10px] outline-none bg-gray-200" />
