@@ -10,15 +10,15 @@ const Header = (props)=>{
                         A React Frontend Developer
                     </div>
                     <div>
-                        <img src="/IMG-20250607-WA0005.jpg" alt=""  className='w-[200px] h-[200px] rounded-[200px] border-4 border-[orange]'/>
+                        <img src="IMG-20250607-WA0005.jpg" alt=""  className='w-[200px] h-[200px] rounded-[200px] border-4 border-[orange]'/>
                     </div>
                 </div>
                 <div className='flex gap-8 justify-center '>
                     <span className={`font-bold text-xl ${isHDark ? 'text-cyan-800':'text-cyan-800'} `}>Skills:</span>
-                    <img src="/icons/html-logo.png" alt="html-logo" title='HTML' className='transition duration-500 ease-in-out hover:scale-[1.2]'/>
-                    <img src="/icons/css-logo.png" alt="css-logo" title='CSS' className='transition duration-500 ease-in-out hover:scale-[1.2]'/>
-                    <img src="/icons/js-logo.png" alt="js-logo" title='JavaScript' width={24} className='transition duration-500 ease-in-out hover:scale-[1.2]'/>
-                    <img src="/icons/react-logo.png" alt="react-logo" title='React' className='transition duration-500 ease-in-out hover:scale-[1.2]'/>
+                    <img src="icons/html-logo.png" alt="html-logo" title='HTML' className='transition duration-500 ease-in-out hover:scale-[1.2]'/>
+                    <img src="icons/css-logo.png" alt="css-logo" title='CSS' className='transition duration-500 ease-in-out hover:scale-[1.2]'/>
+                    <img src="icons/js-logo.png" alt="js-logo" title='JavaScript' width={24} className='transition duration-500 ease-in-out hover:scale-[1.2]'/>
+                    <img src="icons/react-logo.png" alt="react-logo" title='React' className='transition duration-500 ease-in-out hover:scale-[1.2]'/>
                 </div>
             </div>
     </header>

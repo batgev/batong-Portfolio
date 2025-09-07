@@ -4,7 +4,7 @@ const About = (props)=>{
     return <div className={`m-8 flex flex-col gap-8 justify-center items-center`}>
         <div  className="flex gap-2 justify-center items-center md:flex md:gap-8 md:items-center md:justify-center">
             <div className="border-r-4 border-t-4 border-cyan-700 px-2 py-2 rounded-t-lg shadow shadow-[black] transition duration-500 ease-in-out hover:scale-[1.5]  hidden lg:block">
-                <img src="/about-img.jpg" alt=""  className="w-[200px] rounded-full md:w-[200px] md:h-[200px] border-2 border-[red] shadow shadow-[black]"/>
+                <img src="about-img.jpg" alt=""  className="w-[200px] rounded-full md:w-[200px] md:h-[200px] border-2 border-[red] shadow shadow-[black]"/>
             </div>
             <div ref={sectionRef} className="md:ml-[6rem] ml-[0.5rem] transition duration-500 ease-in-out hover:scale-[0.9]" style={{fontFamily:'sans-serif,Arail'}}>
                 <div className="bg-cyan-500 w-[60vw]  md:w-[40vw] p-2 md:p-4 text-cyan-100 text-[15px] md:text-xl font-bold " style={{borderTopRightRadius:'1.5rem',
